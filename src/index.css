@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ios-blue: #007AFF;
+  --color-ios-green: #34C759;
+  --color-ios-red: #FF3B30;
+  --color-ios-orange: #FF9500;
+  --color-ios-purple: #AF52DE;
+  --color-ios-pink: #FF2D55;
+  --color-ios-gray: #8E8E93;
+  --color-ios-gray2: #AEAEB2;
+  --color-ios-gray3: #C7C7CC;
+  --color-ios-gray4: #D1D1D6;
+  --color-ios-gray5: #E5E5EA;
+  --color-ios-gray6: #F2F2F7;
+  --color-ios-bg: #F2F2F7;
+  --color-ios-card: #FFFFFF;
+  --color-ios-separator: rgba(60, 60, 67, 0.1);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+html, body {
+  overscroll-behavior: none;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: #F2F2F7;
+  user-select: none;
+}
+
+/* iOS-style scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* iOS blur effect */
+.ios-blur {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(249, 249, 249, 0.94);
+}
+
+.ios-blur-dark {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(30, 30, 30, 0.94);
+}
+
+/* Smooth transitions */
+.ios-transition {
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* iOS card shadow */
+.ios-card {
+  box-shadow: 0 0.5px 1px rgba(0, 0, 0, 0.05);
+}
+
+/* Guitar chord diagram styles */
+.chord-dot {
+  transition: all 0.15s ease;
+}
+
+.chord-dot:hover {
+  transform: scale(1.2);
+}
+
+/* Page transitions */
+.page-enter {
+  transform: translateX(100%);
+}
+
+.page-enter-active {
+  transform: translateX(0);
+  transition: transform 0.35s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.page-exit {
+  transform: translateX(0);
+}
+
+.page-exit-active {
+  transform: translateX(-30%);
+  transition: transform 0.35s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* Input styles */
+input, textarea {
+  font-size: 16px !important;
+}
+
+/* Active state for list items */
+.ios-list-item:active {
+  background-color: #E5E5EA;
+}
+
+/* Tab bar safe area */
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 20px);
+}
+
+.safe-area-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
